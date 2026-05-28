@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Для лучшей подруги 💖</title>
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial,sans-serif;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow:hidden;
+
+  background:
+  repeating-linear-gradient(
+    45deg,
+    #ffd6e7,
+    #ffd6e7 20px,
+    #ffc2da 20px,
+    #ffc2da 40px
+  );
+}
+
+.hearts{
+  position:absolute;
+  top:20px;
+  font-size:28px;
+  color:white;
+  font-weight:bold;
+  text-shadow:0 0 10px #ff4f81;
+  animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+  from{
+    opacity:0.7;
+  }
+
+  to{
+    opacity:1;
+    transform:scale(1.05);
+  }
+}
+
+.phone{
+  width:340px;
+  height:650px;
+  background:white;
+  border-radius:35px;
+  box-shadow:0 20px 60px rgba(0,0,0,0.15);
+  overflow:hidden;
+  position:relative;
+}
+
+.top{
+  background:linear-gradient(135deg,#ff7eb3,#ff4f81);
+  padding:25px;
+  color:white;
+  text-align:center;
+}
+
+.avatar{
+  width:85px;
+  height:85px;
+  border-radius:50%;
+  border:4px solid white;
+  object-fit:cover;
+
+  display:block;
+  margin:0 auto 10px;
+}
+
+.name{
+  font-size:28px;
+  font-weight:bold;
+}
+
+.status{
+  opacity:0.8;
+  font-size:14px;
+  margin-top:5px;
+}
+
+.chat{
+  padding:20px;
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.msg{
+  max-width:75%;
+  padding:14px 18px;
+  border-radius:18px;
+  font-size:15px;
+  animation:show 0.5s ease;
+}
+
+.left{
+  background:#f1f1f1;
+  align-self:flex-start;
+  border-bottom-left-radius:5px;
+}
+
+.right{
+  background:#ff4f81;
+  color:white;
+  align-self:flex-end;
+  border-bottom-right-radius:5px;
+}
+
+.bottom{
+  position:absolute;
+  bottom:20px;
+  width:100%;
+  display:flex;
+  justify-content:center;
+}
+
+button{
+  padding:14px 30px;
+  border:none;
+  border-radius:30px;
+  background:#111;
+  color:white;
+  font-size:15px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  transform:scale(1.07);
+}
+
+@keyframes show{
+  from{
+    opacity:0;
+    transform:translateY(15px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="hearts">
+💖 ЛУЧШАЯ ПОДРУГА 💖
+</div>
+
+<div class="phone">
+
+  <div class="top">
+
+    <img class="avatar"
+    src="https://global-oss.epal.gg/data/main/cover/2793870/17560671001715957.jpeg">
+
+    <div class="name">Глаза</div>
+
+    <div class="status">В сети</div>
+
+  </div>
+
+  <div class="chat">
+
+    <div class="msg left">
+      привет ✨
+    </div>
+
+    <div class="msg right">
+      ты сегодня как всегда лучшая и прекрасная
+    </div>
+
+    <div class="msg left">
+      правда? 🥺
+    </div>
+
+    <div class="msg right">
+      очень.
+    </div>
+
+    <div class="msg right">
+      и вообще ты лучшая подруга которую я встречал 💫
+    </div>
+
+  </div>
+
+  <div class="bottom">
+    <button onclick="love()">
+      Click me 💌
+    </button>
+  </div>
+
+</div>
+
+<script>
+
+function love(){
+  alert("Ты очень милая 💖");
+}
+
+</script>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Для лучшей подруги 💖</title>
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial,sans-serif;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow:hidden;
+
+  background:
+  repeating-linear-gradient(
+    45deg,
+    #ffd6e7,
+    #ffd6e7 20px,
+    #ffc2da 20px,
+    #ffc2da 40px
+  );
+}
+
+.hearts{
+  position:absolute;
+  top:20px;
+  font-size:28px;
+  color:white;
+  font-weight:bold;
+  text-shadow:0 0 10px #ff4f81;
+  animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+  from{
+    opacity:0.7;
+  }
+
+  to{
+    opacity:1;
+    transform:scale(1.05);
+  }
+}
+
+.phone{
+  width:340px;
+  height:650px;
+  background:white;
+  border-radius:35px;
+  box-shadow:0 20px 60px rgba(0,0,0,0.15);
+  overflow:hidden;
+  position:relative;
+}
+
+.top{
+  background:linear-gradient(135deg,#ff7eb3,#ff4f81);
+  padding:25px;
+  color:white;
+  text-align:center;
+}
+
+.avatar{
+  width:85px;
+  height:85px;
+  border-radius:50%;
+  border:4px solid white;
+  object-fit:cover;
+
+  display:block;
+  margin:0 auto 10px;
+}
+
+.name{
+  font-size:28px;
+  font-weight:bold;
+}
+
+.status{
+  opacity:0.8;
+  font-size:14px;
+  margin-top:5px;
+}
+
+.chat{
+  padding:20px;
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.msg{
+  max-width:75%;
+  padding:14px 18px;
+  border-radius:18px;
+  font-size:15px;
+  animation:show 0.5s ease;
+}
+
+.left{
+  background:#f1f1f1;
+  align-self:flex-start;
+  border-bottom-left-radius:5px;
+}
+
+.right{
+  background:#ff4f81;
+  color:white;
+  align-self:flex-end;
+  border-bottom-right-radius:5px;
+}
+
+.bottom{
+  position:absolute;
+  bottom:20px;
+  width:100%;
+  display:flex;
+  justify-content:center;
+}
+
+button{
+  padding:14px 30px;
+  border:none;
+  border-radius:30px;
+  background:#111;
+  color:white;
+  font-size:15px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  transform:scale(1.07);
+}
+
+@keyframes show{
+  from{
+    opacity:0;
+    transform:translateY(15px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="hearts">
+💖 ЛУЧШАЯ ПОДРУГА 💖
+</div>
+
+<div class="phone">
+
+  <div class="top">
+
